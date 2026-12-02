@@ -17,7 +17,7 @@
   "homepage": "",
   "is_archived": false,
   "is_disabled": false,
-  "fetch_time": "2026-10-01T15:22:22.239567",
+  "fetch_time": "2026-12-02T05:39:00.310266",
   "languages": {
     "Shell": 13115,
     "Python": 11607,
@@ -37,29 +37,15 @@
       "dataLicense": "CC0-1.0",
       "SPDXID": "SPDXRef-DOCUMENT",
       "name": "com.github.pauloluniyi/VGEA",
-      "documentNamespace": "https://spdx.org/spdxdocs/protobom/47b92308-aea1-414d-883f-7e5644272669",
+      "documentNamespace": "https://spdx.org/spdxdocs/protobom/11ec9e69-7b2b-4001-8e67-bd00e2e6fe2f",
       "creationInfo": {
         "creators": [
-          "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+          "Tool: protobom-v0.0.0-20261201200529-8bcc33265f19+dirty",
           "Tool: GitHub.com-Dependency-Graph"
         ],
-        "created": "2026-10-01T15:22:30Z"
+        "created": "2026-12-02T05:39:08Z"
       },
       "packages": [
-        {
-          "name": "snakemake/snakemake-github-action",
-          "SPDXID": "SPDXRef-githubactions-snakemake-snakemake-github-action-1.18.0-2a90d8",
-          "versionInfo": "1.18.0",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:githubactions/snakemake/snakemake-github-action@1.18.0"
-            }
-          ]
-        },
         {
           "name": "actions/checkout",
           "SPDXID": "SPDXRef-githubactions-actions-checkout-2-ce10eb",
@@ -71,6 +57,20 @@
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
               "referenceLocator": "pkg:githubactions/actions/checkout@2"
+            }
+          ]
+        },
+        {
+          "name": "snakemake/snakemake-github-action",
+          "SPDXID": "SPDXRef-githubactions-snakemake-snakemake-github-action-1.18.0-2a90d8",
+          "versionInfo": "1.18.0",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/snakemake/snakemake-github-action@1.18.0"
             }
           ]
         },
@@ -93,12 +93,12 @@
       "relationships": [
         {
           "spdxElementId": "SPDXRef-github-pauloluniyi-VGEA-master-cba6ae",
-          "relatedSpdxElement": "SPDXRef-githubactions-snakemake-snakemake-github-action-1.18.0-2a90d8",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-2-ce10eb",
           "relationshipType": "DEPENDS_ON"
         },
         {
           "spdxElementId": "SPDXRef-github-pauloluniyi-VGEA-master-cba6ae",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-2-ce10eb",
+          "relatedSpdxElement": "SPDXRef-githubactions-snakemake-snakemake-github-action-1.18.0-2a90d8",
           "relationshipType": "DEPENDS_ON"
         },
         {

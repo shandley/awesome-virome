@@ -5,29 +5,29 @@
   "repo_path": "niemasd/ViralMSA",
   "description": "Reference-guided multiple sequence alignment of viral genomes",
   "created_at": "2020-04-17T22:09:50Z",
-  "updated_at": "2026-09-19T06:42:55Z",
-  "pushed_at": "2026-05-30T17:12:22Z",
-  "stars": 72,
-  "watchers": 72,
+  "updated_at": "2026-10-30T03:50:58Z",
+  "pushed_at": "2026-10-27T13:29:59Z",
+  "stars": 75,
+  "watchers": 75,
   "forks": 11,
-  "open_issues": 2,
-  "default_branch": "master",
+  "open_issues": 3,
+  "default_branch": "main",
   "license": "GNU General Public License v3.0",
   "license_url": "https://api.github.com/licenses/gpl-3.0",
   "homepage": "https://niema-lab.github.io/ViralWasm-Epi",
   "is_archived": false,
   "is_disabled": false,
-  "fetch_time": "2026-10-01T15:26:00.996343",
+  "fetch_time": "2026-12-02T05:42:26.513131",
   "languages": {
-    "Python": 51094,
-    "Dockerfile": 4580
+    "Python": 64160,
+    "Dockerfile": 4494
   },
   "topics": [],
   "latest_release": {
-    "name": "ViralMSA v1.1.48",
-    "tag": "1.1.48",
-    "published_at": "2026-05-30T13:55:12Z",
-    "url": "https://github.com/niemasd/ViralMSA/releases/tag/1.1.48"
+    "name": "ViralMSA v1.2.1",
+    "tag": "1.2.1",
+    "published_at": "2026-10-26T23:21:49Z",
+    "url": "https://github.com/niemasd/ViralMSA/releases/tag/1.2.1"
   },
   "dependencies": {
     "sbom": {
@@ -35,47 +35,145 @@
       "dataLicense": "CC0-1.0",
       "SPDXID": "SPDXRef-DOCUMENT",
       "name": "com.github.niemasd/ViralMSA",
-      "documentNamespace": "https://spdx.org/spdxdocs/protobom/d1d7abdd-4763-40fb-89cb-53d933a6f05c",
+      "documentNamespace": "https://spdx.org/spdxdocs/protobom/9d9a3d4b-8ab7-4d35-a022-10066b0b892f",
       "creationInfo": {
         "creators": [
-          "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+          "Tool: protobom-v0.0.0-20261201200529-8bcc33265f19+dirty",
           "Tool: GitHub.com-Dependency-Graph"
         ],
-        "created": "2026-10-01T15:26:09Z"
+        "created": "2026-12-02T05:42:34Z"
       },
       "packages": [
         {
           "name": "svenstaro/upload-release-action",
-          "SPDXID": "SPDXRef-githubactions-svenstaro-upload-release-action-2-0c2132",
-          "versionInfo": "2",
+          "SPDXID": "SPDXRef-githubactions-svenstaro-upload-release-action-2..-9fe8aa",
+          "versionInfo": "2.*.*",
           "downloadLocation": "NOASSERTION",
           "filesAnalyzed": false,
           "externalRefs": [
             {
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
-              "referenceLocator": "pkg:githubactions/svenstaro/upload-release-action@2"
+              "referenceLocator": "pkg:githubactions/svenstaro/upload-release-action@2.%2A.%2A"
             }
           ]
         },
         {
           "name": "actions/checkout",
-          "SPDXID": "SPDXRef-githubactions-actions-checkout-2-ce10eb",
-          "versionInfo": "2",
+          "SPDXID": "SPDXRef-githubactions-actions-checkout-2..-794539",
+          "versionInfo": "2.*.*",
           "downloadLocation": "NOASSERTION",
           "filesAnalyzed": false,
           "externalRefs": [
             {
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
-              "referenceLocator": "pkg:githubactions/actions/checkout@2"
+              "referenceLocator": "pkg:githubactions/actions/checkout@2.%2A.%2A"
+            }
+          ]
+        },
+        {
+          "name": "actions/checkout",
+          "SPDXID": "SPDXRef-githubactions-actions-checkout-7.0.1-53fd8d",
+          "versionInfo": "7.0.1",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/actions/checkout@7.0.1"
+            }
+          ]
+        },
+        {
+          "name": "docker/metadata-action",
+          "SPDXID": "SPDXRef-githubactions-docker-metadata-action-6.2.0-bb40f9",
+          "versionInfo": "6.2.0",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/docker/metadata-action@6.2.0"
+            }
+          ]
+        },
+        {
+          "name": "docker/login-action",
+          "SPDXID": "SPDXRef-githubactions-docker-login-action-4.6.0-fe88e5",
+          "versionInfo": "4.6.0",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/docker/login-action@4.6.0"
+            }
+          ]
+        },
+        {
+          "name": "docker/build-push-action",
+          "SPDXID": "SPDXRef-githubactions-docker-build-push-action-7.4.0-010745",
+          "versionInfo": "7.4.0",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/docker/build-push-action@7.4.0"
+            }
+          ]
+        },
+        {
+          "name": "docker/setup-buildx-action",
+          "SPDXID": "SPDXRef-githubactions-docker-setup-buildx-action-4.4.1-f70e1f",
+          "versionInfo": "4.4.1",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/docker/setup-buildx-action@4.4.1"
+            }
+          ]
+        },
+        {
+          "name": "actions/setup-python",
+          "SPDXID": "SPDXRef-githubactions-actions-setup-python-7..-900e64",
+          "versionInfo": "7.*.*",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/actions/setup-python@7.%2A.%2A"
+            }
+          ]
+        },
+        {
+          "name": "actions/checkout",
+          "SPDXID": "SPDXRef-githubactions-actions-checkout-6..-b6d641",
+          "versionInfo": "6.*.*",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/actions/checkout@6.%2A.%2A"
             }
           ]
         },
         {
           "name": "com.github.niemasd/ViralMSA",
-          "SPDXID": "SPDXRef-github-niemasd-ViralMSA-master-1ec1f4",
-          "versionInfo": "master",
+          "SPDXID": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
+          "versionInfo": "main",
           "downloadLocation": "git+https://github.com/niemasd/ViralMSA",
           "filesAnalyzed": false,
           "licenseDeclared": "GPL-3.0",
@@ -83,25 +181,60 @@
             {
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
-              "referenceLocator": "pkg:github/niemasd/ViralMSA@master"
+              "referenceLocator": "pkg:github/niemasd/ViralMSA@main"
             }
           ]
         }
       ],
       "relationships": [
         {
-          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-master-1ec1f4",
-          "relatedSpdxElement": "SPDXRef-githubactions-svenstaro-upload-release-action-2-0c2132",
+          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-2..-794539",
           "relationshipType": "DEPENDS_ON"
         },
         {
-          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-master-1ec1f4",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-2-ce10eb",
+          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-7.0.1-53fd8d",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
+          "relatedSpdxElement": "SPDXRef-githubactions-docker-metadata-action-6.2.0-bb40f9",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
+          "relatedSpdxElement": "SPDXRef-githubactions-docker-login-action-4.6.0-fe88e5",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-7..-900e64",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-6..-b6d641",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
+          "relatedSpdxElement": "SPDXRef-githubactions-docker-build-push-action-7.4.0-010745",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
+          "relatedSpdxElement": "SPDXRef-githubactions-docker-setup-buildx-action-4.4.1-f70e1f",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
+          "relatedSpdxElement": "SPDXRef-githubactions-svenstaro-upload-release-action-2..-9fe8aa",
           "relationshipType": "DEPENDS_ON"
         },
         {
           "spdxElementId": "SPDXRef-DOCUMENT",
-          "relatedSpdxElement": "SPDXRef-github-niemasd-ViralMSA-master-1ec1f4",
+          "relatedSpdxElement": "SPDXRef-github-niemasd-ViralMSA-main-1ec1f4",
           "relationshipType": "DESCRIBES"
         }
       ]

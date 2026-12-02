@@ -17,7 +17,7 @@
   "homepage": null,
   "is_archived": false,
   "is_disabled": false,
-  "fetch_time": "2026-10-01T15:23:31.130977",
+  "fetch_time": "2026-12-02T05:40:06.953407",
   "languages": {
     "Python": 396095
   },
@@ -29,16 +29,42 @@
       "dataLicense": "CC0-1.0",
       "SPDXID": "SPDXRef-DOCUMENT",
       "name": "com.github.PAiewsakun/GRAViTy",
-      "documentNamespace": "https://spdx.org/spdxdocs/protobom/e4fc1cd6-ea50-4e35-8230-e6231819ac4b",
+      "documentNamespace": "https://spdx.org/spdxdocs/protobom/7dfc6e5e-92b0-4834-8782-31a8c4a9d077",
       "comment": "Exact versions could not be resolved for some packages. For more information: https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph#dependencies-included.",
       "creationInfo": {
         "creators": [
-          "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+          "Tool: protobom-v0.0.0-20261201200529-8bcc33265f19+dirty",
           "Tool: GitHub.com-Dependency-Graph"
         ],
-        "created": "2026-10-01T15:23:39Z"
+        "created": "2026-12-02T05:40:14Z"
       },
       "packages": [
+        {
+          "name": "matplotlib",
+          "SPDXID": "SPDXRef-pypi-matplotlib-b60cf8",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/matplotlib"
+            }
+          ]
+        },
+        {
+          "name": "scikit-learn",
+          "SPDXID": "SPDXRef-pypi-scikit-learn-3b5320",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/scikit-learn"
+            }
+          ]
+        },
         {
           "name": "biopython",
           "SPDXID": "SPDXRef-pypi-biopython-e97b89",
@@ -105,32 +131,6 @@
           ]
         },
         {
-          "name": "matplotlib",
-          "SPDXID": "SPDXRef-pypi-matplotlib-b60cf8",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/matplotlib"
-            }
-          ]
-        },
-        {
-          "name": "scikit-learn",
-          "SPDXID": "SPDXRef-pypi-scikit-learn-3b5320",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/scikit-learn"
-            }
-          ]
-        },
-        {
           "name": "com.github.PAiewsakun/GRAViTy",
           "SPDXID": "SPDXRef-github-PAiewsakun-GRAViTy-master-435dfc",
           "versionInfo": "master",
@@ -146,16 +146,6 @@
         }
       ],
       "relationships": [
-        {
-          "spdxElementId": "SPDXRef-github-PAiewsakun-GRAViTy-master-435dfc",
-          "relatedSpdxElement": "SPDXRef-pypi-scipy-eaf387",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-PAiewsakun-GRAViTy-master-435dfc",
-          "relatedSpdxElement": "SPDXRef-pypi-matplotlib-b60cf8",
-          "relationshipType": "DEPENDS_ON"
-        },
         {
           "spdxElementId": "SPDXRef-github-PAiewsakun-GRAViTy-master-435dfc",
           "relatedSpdxElement": "SPDXRef-pypi-scikit-learn-3b5320",
@@ -179,6 +169,16 @@
         {
           "spdxElementId": "SPDXRef-github-PAiewsakun-GRAViTy-master-435dfc",
           "relatedSpdxElement": "SPDXRef-pypi-numpy-bb58d5",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-PAiewsakun-GRAViTy-master-435dfc",
+          "relatedSpdxElement": "SPDXRef-pypi-scipy-eaf387",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-PAiewsakun-GRAViTy-master-435dfc",
+          "relatedSpdxElement": "SPDXRef-pypi-matplotlib-b60cf8",
           "relationshipType": "DEPENDS_ON"
         },
         {
