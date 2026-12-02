@@ -17,7 +17,7 @@
   "homepage": null,
   "is_archived": false,
   "is_disabled": false,
-  "fetch_time": "2026-10-01T15:13:58.048345",
+  "fetch_time": "2026-12-02T05:30:28.213133",
   "languages": {
     "Python": 26000
   },
@@ -29,16 +29,30 @@
       "dataLicense": "CC0-1.0",
       "SPDXID": "SPDXRef-DOCUMENT",
       "name": "com.github.gussow/seeker",
-      "documentNamespace": "https://spdx.org/spdxdocs/protobom/7e883301-14fd-4ed2-9ecb-cf003bb4f026",
+      "documentNamespace": "https://spdx.org/spdxdocs/protobom/4fa2fc67-0d01-4826-91cf-0f47804e385b",
       "comment": "Exact versions could not be resolved for some packages. For more information: https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph#dependencies-included.",
       "creationInfo": {
         "creators": [
-          "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+          "Tool: protobom-v0.0.0-20261201200529-8bcc33265f19+dirty",
           "Tool: GitHub.com-Dependency-Graph"
         ],
-        "created": "2026-10-01T15:14:06Z"
+        "created": "2026-12-02T05:30:36Z"
       },
       "packages": [
+        {
+          "name": "tensorflow",
+          "SPDXID": "SPDXRef-pypi-tensorflow-9bd82c",
+          "versionInfo": ">= 2.0.0",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/tensorflow"
+            }
+          ]
+        },
         {
           "name": "nose",
           "SPDXID": "SPDXRef-pypi-nose-3d1917",
@@ -67,20 +81,6 @@
           ]
         },
         {
-          "name": "tensorflow",
-          "SPDXID": "SPDXRef-pypi-tensorflow-9bd82c",
-          "versionInfo": ">= 2.0.0",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/tensorflow"
-            }
-          ]
-        },
-        {
           "name": "com.github.gussow/seeker",
           "SPDXID": "SPDXRef-github-gussow-seeker-master-dce40b",
           "versionInfo": "master",
@@ -99,17 +99,17 @@
       "relationships": [
         {
           "spdxElementId": "SPDXRef-github-gussow-seeker-master-dce40b",
+          "relatedSpdxElement": "SPDXRef-pypi-tensorflow-9bd82c",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-gussow-seeker-master-dce40b",
           "relatedSpdxElement": "SPDXRef-pypi-nose-3d1917",
           "relationshipType": "DEPENDS_ON"
         },
         {
           "spdxElementId": "SPDXRef-github-gussow-seeker-master-dce40b",
           "relatedSpdxElement": "SPDXRef-pypi-numpy-04888f",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-gussow-seeker-master-dce40b",
-          "relatedSpdxElement": "SPDXRef-pypi-tensorflow-9bd82c",
           "relationshipType": "DEPENDS_ON"
         },
         {
