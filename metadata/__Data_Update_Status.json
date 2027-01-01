@@ -6,7 +6,7 @@
   "description": "A listing of software, tools and databases useful for virome analysis",
   "created_at": "2025-02-25T01:55:50Z",
   "updated_at": "2026-11-14T22:26:44Z",
-  "pushed_at": "2026-11-29T16:55:23Z",
+  "pushed_at": "2026-12-27T15:17:37Z",
   "stars": 96,
   "watchers": 96,
   "forks": 20,
@@ -17,7 +17,7 @@
   "homepage": "",
   "is_archived": false,
   "is_disabled": false,
-  "fetch_time": "2026-12-02T05:25:47.444087",
+  "fetch_time": "2027-01-01T16:25:33.369312",
   "languages": {
     "Python": 356151,
     "HTML": 310071,
@@ -44,30 +44,17 @@
       "dataLicense": "CC0-1.0",
       "SPDXID": "SPDXRef-DOCUMENT",
       "name": "com.github.shandley/awesome-virome",
-      "documentNamespace": "https://spdx.org/spdxdocs/protobom/9e67cec8-c5b6-45df-a32d-f0e11e6f05da",
+      "documentNamespace": "https://spdx.org/spdxdocs/protobom/19c0040b-f80a-4c1d-b188-3f38140d3c59",
       "comment": "Exact versions could not be resolved for some packages. For more information: https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph#dependencies-included.",
       "creationInfo": {
         "creators": [
-          "Tool: protobom-v0.0.0-20261201200529-8bcc33265f19+dirty",
+          "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
           "Tool: GitHub.com-Dependency-Graph",
           "Tool: dependabot"
         ],
-        "created": "2026-12-02T05:25:55Z"
+        "created": "2027-01-01T16:25:41Z"
       },
       "packages": [
-        {
-          "name": "mkdocs",
-          "SPDXID": "SPDXRef-pypi-mkdocs-1bd2de",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/mkdocs"
-            }
-          ]
-        },
         {
           "name": "mkdocs-material",
           "SPDXID": "SPDXRef-pypi-mkdocs-material-4445ab",
@@ -95,15 +82,15 @@
           ]
         },
         {
-          "name": "pyyaml",
-          "SPDXID": "SPDXRef-pypi-pyyaml-864b86",
+          "name": "mkdocs",
+          "SPDXID": "SPDXRef-pypi-mkdocs-1bd2de",
           "downloadLocation": "NOASSERTION",
           "filesAnalyzed": false,
           "externalRefs": [
             {
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/pyyaml"
+              "referenceLocator": "pkg:pypi/mkdocs"
             }
           ]
         },
@@ -160,16 +147,15 @@
           ]
         },
         {
-          "name": "actions/checkout",
-          "SPDXID": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
-          "versionInfo": "4.*.*",
+          "name": "pyyaml",
+          "SPDXID": "SPDXRef-pypi-pyyaml-864b86",
           "downloadLocation": "NOASSERTION",
           "filesAnalyzed": false,
           "externalRefs": [
             {
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
-              "referenceLocator": "pkg:githubactions/actions/checkout@4.%2A.%2A"
+              "referenceLocator": "pkg:pypi/pyyaml"
             }
           ]
         },
@@ -212,6 +198,20 @@
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
               "referenceLocator": "pkg:githubactions/actions/setup-python@5.%2A.%2A"
+            }
+          ]
+        },
+        {
+          "name": "actions/checkout",
+          "SPDXID": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
+          "versionInfo": "4.*.*",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/actions/checkout@4.%2A.%2A"
             }
           ]
         },
@@ -276,11 +276,6 @@
       "relationships": [
         {
           "spdxElementId": "SPDXRef-github-shandley-awesome-virome-main-e80557",
-          "relatedSpdxElement": "SPDXRef-pypi-mkdocs-1bd2de",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-shandley-awesome-virome-main-e80557",
           "relatedSpdxElement": "SPDXRef-pypi-mkdocs-material-4445ab",
           "relationshipType": "DEPENDS_ON"
         },
@@ -291,7 +286,7 @@
         },
         {
           "spdxElementId": "SPDXRef-github-shandley-awesome-virome-main-e80557",
-          "relatedSpdxElement": "SPDXRef-pypi-pyyaml-864b86",
+          "relatedSpdxElement": "SPDXRef-pypi-mkdocs-1bd2de",
           "relationshipType": "DEPENDS_ON"
         },
         {
@@ -316,7 +311,12 @@
         },
         {
           "spdxElementId": "SPDXRef-github-shandley-awesome-virome-main-e80557",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
+          "relatedSpdxElement": "SPDXRef-pypi-pyyaml-864b86",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-shandley-awesome-virome-main-e80557",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-4..-05a6a2",
           "relationshipType": "DEPENDS_ON"
         },
         {
@@ -336,17 +336,17 @@
         },
         {
           "spdxElementId": "SPDXRef-github-shandley-awesome-virome-main-e80557",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-shandley-awesome-virome-main-e80557",
           "relatedSpdxElement": "SPDXRef-githubactions-actions-cache-4..-0645a2",
           "relationshipType": "DEPENDS_ON"
         },
         {
           "spdxElementId": "SPDXRef-github-shandley-awesome-virome-main-e80557",
           "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-3..-10c23e",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-shandley-awesome-virome-main-e80557",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-4..-05a6a2",
           "relationshipType": "DEPENDS_ON"
         },
         {

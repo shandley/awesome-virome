@@ -5,7 +5,7 @@
   "repo_path": "EBI-Metagenomics/emg-viral-pipeline",
   "description": "VIRify: detection of phages and eukaryotic viruses from metagenomic and metatranscriptomic assemblies",
   "created_at": "2020-04-29T16:04:00Z",
-  "updated_at": "2026-11-26T09:42:38Z",
+  "updated_at": "2026-12-29T19:41:38Z",
   "pushed_at": "2026-11-30T13:53:12Z",
   "stars": 155,
   "watchers": 155,
@@ -17,7 +17,7 @@
   "homepage": "",
   "is_archived": false,
   "is_disabled": false,
-  "fetch_time": "2026-12-02T05:40:50.373973",
+  "fetch_time": "2027-01-01T16:40:34.856543",
   "languages": {
     "Python": 292038,
     "Nextflow": 108840,
@@ -45,31 +45,16 @@
       "dataLicense": "CC0-1.0",
       "SPDXID": "SPDXRef-DOCUMENT",
       "name": "com.github.EBI-Metagenomics/emg-viral-pipeline",
-      "documentNamespace": "https://spdx.org/spdxdocs/protobom/01e568e4-fc02-42bf-ad3d-9e6c31c074b6",
+      "documentNamespace": "https://spdx.org/spdxdocs/protobom/44c0b5f4-f4eb-4e68-a329-4ba02710ee62",
       "creationInfo": {
         "creators": [
-          "Tool: protobom-v0.0.0-20261201200529-8bcc33265f19+dirty",
+          "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
           "Tool: GitHub.com-Dependency-Graph",
           "Tool: dependabot"
         ],
-        "created": "2026-12-02T05:40:58Z"
+        "created": "2027-01-01T16:40:42Z"
       },
       "packages": [
-        {
-          "name": "ruamel-yaml",
-          "SPDXID": "SPDXRef-pypi-ruamel-yaml-0.18.14-d71d13",
-          "versionInfo": "0.18.14",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "licenseConcluded": "MIT",
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/ruamel-yaml@0.18.14"
-            }
-          ]
-        },
         {
           "name": "biopython",
           "SPDXID": "SPDXRef-pypi-biopython-1.85-fd0cf5",
@@ -131,6 +116,21 @@
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
               "referenceLocator": "pkg:pypi/pytest@9.0.3"
+            }
+          ]
+        },
+        {
+          "name": "ruamel-yaml",
+          "SPDXID": "SPDXRef-pypi-ruamel-yaml-0.18.14-d71d13",
+          "versionInfo": "0.18.14",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "licenseConcluded": "MIT",
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/ruamel-yaml@0.18.14"
             }
           ]
         },
@@ -198,20 +198,6 @@
           ]
         },
         {
-          "name": "actions/checkout",
-          "SPDXID": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
-          "versionInfo": "4.*.*",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:githubactions/actions/checkout@4.%2A.%2A"
-            }
-          ]
-        },
-        {
           "name": "actions/setup-python",
           "SPDXID": "SPDXRef-githubactions-actions-setup-python-5..-ef8212",
           "versionInfo": "5.*.*",
@@ -222,6 +208,20 @@
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
               "referenceLocator": "pkg:githubactions/actions/setup-python@5.%2A.%2A"
+            }
+          ]
+        },
+        {
+          "name": "actions/checkout",
+          "SPDXID": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
+          "versionInfo": "4.*.*",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/actions/checkout@4.%2A.%2A"
             }
           ]
         },
@@ -314,11 +314,6 @@
       "relationships": [
         {
           "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
-          "relatedSpdxElement": "SPDXRef-pypi-ruamel-yaml-0.18.14-d71d13",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
           "relatedSpdxElement": "SPDXRef-pypi-biopython-1.85-fd0cf5",
           "relationshipType": "DEPENDS_ON"
         },
@@ -335,6 +330,11 @@
         {
           "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
           "relatedSpdxElement": "SPDXRef-pypi-pytest-9.0.3-e9136a",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
+          "relatedSpdxElement": "SPDXRef-pypi-ruamel-yaml-0.18.14-d71d13",
           "relationshipType": "DEPENDS_ON"
         },
         {
@@ -359,6 +359,26 @@
         },
         {
           "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-5..-7acfc6",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-6..-9454b1",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-5..-ef8212",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
           "relatedSpdxElement": "SPDXRef-githubactions-jlumbroso-free-disk-space-main-d0ad58",
           "relationshipType": "DEPENDS_ON"
         },
@@ -370,26 +390,6 @@
         {
           "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
           "relatedSpdxElement": "SPDXRef-githubactions-nf-core-setup-nextflow-3..-f3c2e3",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-5..-7acfc6",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-6..-9454b1",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-EBI-Metagenomics-emg-viral-pipeline-master-0d32b0",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-5..-ef8212",
           "relationshipType": "DEPENDS_ON"
         },
         {

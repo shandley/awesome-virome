@@ -5,7 +5,7 @@
   "repo_path": "bobeobibo/phigaro",
   "description": "Phigaro is a scalable command-line tool for predicting phages and prophages",
   "created_at": "2017-08-21T10:33:28Z",
-  "updated_at": "2026-08-04T08:14:26Z",
+  "updated_at": "2026-12-22T15:30:36Z",
   "pushed_at": "2024-01-08T18:29:37Z",
   "stars": 53,
   "watchers": 53,
@@ -17,7 +17,7 @@
   "homepage": "",
   "is_archived": false,
   "is_disabled": false,
-  "fetch_time": "2026-12-02T05:33:54.270514",
+  "fetch_time": "2027-01-01T16:33:43.113381",
   "languages": {
     "HTML": 286272,
     "Python": 147473,
@@ -50,16 +50,42 @@
       "dataLicense": "CC0-1.0",
       "SPDXID": "SPDXRef-DOCUMENT",
       "name": "com.github.bobeobibo/phigaro",
-      "documentNamespace": "https://spdx.org/spdxdocs/protobom/f2c2aea0-e941-41d3-a191-256c002247c1",
+      "documentNamespace": "https://spdx.org/spdxdocs/protobom/a65fe4ee-5b82-4f56-80b3-93200303f259",
       "comment": "Exact versions could not be resolved for some packages. For more information: https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph#dependencies-included.",
       "creationInfo": {
         "creators": [
-          "Tool: protobom-v0.0.0-20261201200529-8bcc33265f19+dirty",
+          "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
           "Tool: GitHub.com-Dependency-Graph"
         ],
-        "created": "2026-12-02T05:34:02Z"
+        "created": "2027-01-01T16:33:51Z"
       },
       "packages": [
+        {
+          "name": "singleton",
+          "SPDXID": "SPDXRef-pypi-singleton-97c500",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/singleton"
+            }
+          ]
+        },
+        {
+          "name": "numpy",
+          "SPDXID": "SPDXRef-pypi-numpy-bb58d5",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/numpy"
+            }
+          ]
+        },
         {
           "name": "plotly",
           "SPDXID": "SPDXRef-pypi-plotly-d7daa2",
@@ -140,29 +166,16 @@
           ]
         },
         {
-          "name": "six",
-          "SPDXID": "SPDXRef-pypi-six-8d8a98",
-          "versionInfo": ">= 1.7.0",
+          "name": "pandas",
+          "SPDXID": "SPDXRef-pypi-pandas-30f51e",
+          "versionInfo": ">= 0.23.4",
           "downloadLocation": "NOASSERTION",
           "filesAnalyzed": false,
           "externalRefs": [
             {
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/six"
-            }
-          ]
-        },
-        {
-          "name": "numpy",
-          "SPDXID": "SPDXRef-pypi-numpy-bb58d5",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/numpy"
+              "referenceLocator": "pkg:pypi/pandas"
             }
           ]
         },
@@ -207,29 +220,16 @@
           ]
         },
         {
-          "name": "pandas",
-          "SPDXID": "SPDXRef-pypi-pandas-30f51e",
-          "versionInfo": ">= 0.23.4",
+          "name": "six",
+          "SPDXID": "SPDXRef-pypi-six-8d8a98",
+          "versionInfo": ">= 1.7.0",
           "downloadLocation": "NOASSERTION",
           "filesAnalyzed": false,
           "externalRefs": [
             {
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/pandas"
-            }
-          ]
-        },
-        {
-          "name": "singleton",
-          "SPDXID": "SPDXRef-pypi-singleton-97c500",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/singleton"
+              "referenceLocator": "pkg:pypi/six"
             }
           ]
         },
@@ -252,47 +252,12 @@
       "relationships": [
         {
           "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
-          "relatedSpdxElement": "SPDXRef-pypi-argparse-fcb7a4",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
-          "relatedSpdxElement": "SPDXRef-pypi-pandas-30f51e",
+          "relatedSpdxElement": "SPDXRef-pypi-six-8d8a98",
           "relationshipType": "DEPENDS_ON"
         },
         {
           "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
           "relatedSpdxElement": "SPDXRef-pypi-singleton-97c500",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
-          "relatedSpdxElement": "SPDXRef-pypi-lxml-7c1e66",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
-          "relatedSpdxElement": "SPDXRef-pypi-future-b38091",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
-          "relatedSpdxElement": "SPDXRef-pypi-biopython-e97b89",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
-          "relatedSpdxElement": "SPDXRef-pypi-numpy-bb58d5",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
-          "relatedSpdxElement": "SPDXRef-pypi-sh-d81fb1",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
-          "relatedSpdxElement": "SPDXRef-pypi-pyyaml-816b69",
           "relationshipType": "DEPENDS_ON"
         },
         {
@@ -307,12 +272,47 @@
         },
         {
           "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
+          "relatedSpdxElement": "SPDXRef-pypi-future-b38091",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
+          "relatedSpdxElement": "SPDXRef-pypi-pandas-30f51e",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
+          "relatedSpdxElement": "SPDXRef-pypi-pyyaml-816b69",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
+          "relatedSpdxElement": "SPDXRef-pypi-numpy-bb58d5",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
           "relatedSpdxElement": "SPDXRef-pypi-beautifulsoup4-2f8a40",
           "relationshipType": "DEPENDS_ON"
         },
         {
           "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
-          "relatedSpdxElement": "SPDXRef-pypi-six-8d8a98",
+          "relatedSpdxElement": "SPDXRef-pypi-lxml-7c1e66",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
+          "relatedSpdxElement": "SPDXRef-pypi-biopython-e97b89",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
+          "relatedSpdxElement": "SPDXRef-pypi-argparse-fcb7a4",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-bobeobibo-phigaro-master-5c29a3",
+          "relatedSpdxElement": "SPDXRef-pypi-sh-d81fb1",
           "relationshipType": "DEPENDS_ON"
         },
         {
