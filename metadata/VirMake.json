@@ -5,11 +5,11 @@
   "repo_path": "Rounge-lab/VirMake",
   "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
   "created_at": "2023-08-16T13:53:05Z",
-  "updated_at": "2026-12-01T11:09:09Z",
-  "pushed_at": "2026-11-27T15:06:55Z",
-  "stars": 11,
-  "watchers": 11,
-  "forks": 2,
+  "updated_at": "2026-12-25T02:50:08Z",
+  "pushed_at": "2027-01-01T14:48:14Z",
+  "stars": 18,
+  "watchers": 18,
+  "forks": 5,
   "open_issues": 3,
   "default_branch": "main",
   "license": "GNU General Public License v3.0",
@@ -17,7 +17,7 @@
   "homepage": "https://virmake.readthedocs.io/",
   "is_archived": false,
   "is_disabled": false,
-  "fetch_time": "2026-12-02T05:31:37.315474",
+  "fetch_time": "2027-01-01T16:31:26.301549",
   "languages": {
     "Python": 221910,
     "R": 15190,
@@ -36,27 +36,27 @@
       "dataLicense": "CC0-1.0",
       "SPDXID": "SPDXRef-DOCUMENT",
       "name": "com.github.Rounge-lab/VirMake",
-      "documentNamespace": "https://spdx.org/spdxdocs/protobom/c1331b6b-76c5-4401-8a0f-c5d6990cd190",
+      "documentNamespace": "https://spdx.org/spdxdocs/protobom/ead300f9-5b6f-4402-9501-66d25807905c",
       "comment": "Exact versions could not be resolved for some packages. For more information: https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph#dependencies-included.",
       "creationInfo": {
         "creators": [
-          "Tool: protobom-v0.0.0-20261201200529-8bcc33265f19+dirty",
+          "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
           "Tool: GitHub.com-Dependency-Graph",
           "Tool: dependabot"
         ],
-        "created": "2026-12-02T05:31:45Z"
+        "created": "2027-01-01T16:31:34Z"
       },
       "packages": [
         {
-          "name": "platformdirs",
-          "SPDXID": "SPDXRef-pypi-platformdirs-ad2645",
+          "name": "hatchling",
+          "SPDXID": "SPDXRef-pypi-hatchling-f45ffc",
           "downloadLocation": "NOASSERTION",
           "filesAnalyzed": false,
           "externalRefs": [
             {
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/platformdirs"
+              "referenceLocator": "pkg:pypi/hatchling"
             }
           ]
         },
@@ -70,6 +70,19 @@
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
               "referenceLocator": "pkg:pypi/pytest"
+            }
+          ]
+        },
+        {
+          "name": "ruff",
+          "SPDXID": "SPDXRef-pypi-ruff-1b45d6",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/ruff"
             }
           ]
         },
@@ -100,58 +113,6 @@
           ]
         },
         {
-          "name": "hatchling",
-          "SPDXID": "SPDXRef-pypi-hatchling-f45ffc",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/hatchling"
-            }
-          ]
-        },
-        {
-          "name": "pyright",
-          "SPDXID": "SPDXRef-pypi-pyright-c3da57",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/pyright"
-            }
-          ]
-        },
-        {
-          "name": "pre-commit",
-          "SPDXID": "SPDXRef-pypi-pre-commit-d49aaf",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/pre-commit"
-            }
-          ]
-        },
-        {
-          "name": "ruff",
-          "SPDXID": "SPDXRef-pypi-ruff-1b45d6",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/ruff"
-            }
-          ]
-        },
-        {
           "name": "pandas",
           "SPDXID": "SPDXRef-pypi-pandas-ee9dc8",
           "downloadLocation": "NOASSERTION",
@@ -178,6 +139,19 @@
           ]
         },
         {
+          "name": "pre-commit",
+          "SPDXID": "SPDXRef-pypi-pre-commit-d49aaf",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/pre-commit"
+            }
+          ]
+        },
+        {
           "name": "snakemake",
           "SPDXID": "SPDXRef-pypi-snakemake-127095",
           "downloadLocation": "NOASSERTION",
@@ -187,6 +161,46 @@
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
               "referenceLocator": "pkg:pypi/snakemake"
+            }
+          ]
+        },
+        {
+          "name": "pyright",
+          "SPDXID": "SPDXRef-pypi-pyright-c3da57",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/pyright"
+            }
+          ]
+        },
+        {
+          "name": "platformdirs",
+          "SPDXID": "SPDXRef-pypi-platformdirs-ad2645",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/platformdirs"
+            }
+          ]
+        },
+        {
+          "name": "actions/checkout",
+          "SPDXID": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
+          "versionInfo": "4.*.*",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/actions/checkout@4.%2A.%2A"
             }
           ]
         },
@@ -215,20 +229,6 @@
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
               "referenceLocator": "pkg:githubactions/prefix-dev/setup-pixi@0.8.1"
-            }
-          ]
-        },
-        {
-          "name": "actions/checkout",
-          "SPDXID": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
-          "versionInfo": "4.*.*",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:githubactions/actions/checkout@4.%2A.%2A"
             }
           ]
         },
@@ -265,12 +265,17 @@
       "relationships": [
         {
           "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
-          "relatedSpdxElement": "SPDXRef-pypi-platformdirs-ad2645",
+          "relatedSpdxElement": "SPDXRef-pypi-hatchling-f45ffc",
           "relationshipType": "DEPENDS_ON"
         },
         {
           "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
           "relatedSpdxElement": "SPDXRef-pypi-pytest-d9d610",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
+          "relatedSpdxElement": "SPDXRef-pypi-ruff-1b45d6",
           "relationshipType": "DEPENDS_ON"
         },
         {
@@ -285,26 +290,6 @@
         },
         {
           "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
-          "relatedSpdxElement": "SPDXRef-pypi-hatchling-f45ffc",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
-          "relatedSpdxElement": "SPDXRef-pypi-pyright-c3da57",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
-          "relatedSpdxElement": "SPDXRef-pypi-pre-commit-d49aaf",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
-          "relatedSpdxElement": "SPDXRef-pypi-ruff-1b45d6",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
           "relatedSpdxElement": "SPDXRef-pypi-pandas-ee9dc8",
           "relationshipType": "DEPENDS_ON"
         },
@@ -315,7 +300,32 @@
         },
         {
           "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
+          "relatedSpdxElement": "SPDXRef-pypi-pre-commit-d49aaf",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
           "relatedSpdxElement": "SPDXRef-pypi-snakemake-127095",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
+          "relatedSpdxElement": "SPDXRef-pypi-pyright-c3da57",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
+          "relatedSpdxElement": "SPDXRef-pypi-platformdirs-ad2645",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-5..-ef8212",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
           "relationshipType": "DEPENDS_ON"
         },
         {
@@ -326,16 +336,6 @@
         {
           "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
           "relatedSpdxElement": "SPDXRef-githubactions-prefix-dev-setup-pixi-0.8.1-5b7b2f",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-Rounge-lab-VirMake-main-393236",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-5..-ef8212",
           "relationshipType": "DEPENDS_ON"
         },
         {

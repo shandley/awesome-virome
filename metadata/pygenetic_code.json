@@ -17,7 +17,7 @@
   "homepage": "",
   "is_archived": false,
   "is_disabled": false,
-  "fetch_time": "2026-12-02T05:42:34.518156",
+  "fetch_time": "2027-01-01T16:42:22.783012",
   "languages": {
     "C": 55369,
     "Python": 52451,
@@ -36,16 +36,44 @@
       "dataLicense": "CC0-1.0",
       "SPDXID": "SPDXRef-DOCUMENT",
       "name": "com.github.linsalrob/genetic_codes",
-      "documentNamespace": "https://spdx.org/spdxdocs/protobom/2e7bc932-0e95-43d0-8e1a-0924dd5ca88d",
+      "documentNamespace": "https://spdx.org/spdxdocs/protobom/fcbfb400-f4e6-4234-9e88-587fce104b28",
       "comment": "Exact versions could not be resolved for some packages. For more information: https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph#dependencies-included.",
       "creationInfo": {
         "creators": [
-          "Tool: protobom-v0.0.0-20261201200529-8bcc33265f19+dirty",
+          "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
           "Tool: GitHub.com-Dependency-Graph"
         ],
-        "created": "2026-12-02T05:42:42Z"
+        "created": "2027-01-01T16:42:30Z"
       },
       "packages": [
+        {
+          "name": "actions/checkout",
+          "SPDXID": "SPDXRef-githubactions-actions-checkout-3-87103a",
+          "versionInfo": "3",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/actions/checkout@3"
+            }
+          ]
+        },
+        {
+          "name": "actions/setup-python",
+          "SPDXID": "SPDXRef-githubactions-actions-setup-python-3-1e15b1",
+          "versionInfo": "3",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:githubactions/actions/setup-python@3"
+            }
+          ]
+        },
         {
           "name": "pypa/gh-action-pypi-publish",
           "SPDXID": "SPDXRef-githubactions-pypa-gh-action-pypi-publish-releasev1-cecdad",
@@ -144,34 +172,6 @@
           ]
         },
         {
-          "name": "actions/checkout",
-          "SPDXID": "SPDXRef-githubactions-actions-checkout-3-87103a",
-          "versionInfo": "3",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:githubactions/actions/checkout@3"
-            }
-          ]
-        },
-        {
-          "name": "actions/setup-python",
-          "SPDXID": "SPDXRef-githubactions-actions-setup-python-3-1e15b1",
-          "versionInfo": "3",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:githubactions/actions/setup-python@3"
-            }
-          ]
-        },
-        {
           "name": "com.github.linsalrob/genetic_codes",
           "SPDXID": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
           "versionInfo": "main",
@@ -188,26 +188,6 @@
         }
       ],
       "relationships": [
-        {
-          "spdxElementId": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-download-artifact-4..-958748",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-5..-7acfc6",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
-          "relatedSpdxElement": "SPDXRef-pypi-pytest-58b13b",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
-          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-3-87103a",
-          "relationshipType": "DEPENDS_ON"
-        },
         {
           "spdxElementId": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
           "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-3-1e15b1",
@@ -230,7 +210,27 @@
         },
         {
           "spdxElementId": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-3-87103a",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-download-artifact-4..-958748",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
+          "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-5..-7acfc6",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
           "relatedSpdxElement": "SPDXRef-githubactions-pypa-cibuildwheel-2.16.5-3fee97",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-linsalrob-geneticcodes-main-773a2f",
+          "relatedSpdxElement": "SPDXRef-pypi-pytest-58b13b",
           "relationshipType": "DEPENDS_ON"
         },
         {

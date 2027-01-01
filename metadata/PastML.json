@@ -6,18 +6,18 @@
   "description": "Ancestral character reconstruction and visualisation for rooted phylogenetic trees",
   "created_at": "2018-11-15T13:59:04Z",
   "updated_at": "2026-07-14T08:54:30Z",
-  "pushed_at": "2026-11-30T09:08:18Z",
+  "pushed_at": "2027-01-01T09:25:26Z",
   "stars": 42,
   "watchers": 42,
-  "forks": 10,
-  "open_issues": 10,
+  "forks": 11,
+  "open_issues": 11,
   "default_branch": "master",
   "license": "GNU General Public License v3.0",
   "license_url": "https://api.github.com/licenses/gpl-3.0",
   "homepage": "https://pastml.pasteur.fr",
   "is_archived": false,
   "is_disabled": false,
-  "fetch_time": "2026-12-02T05:46:47.212034",
+  "fetch_time": "2027-01-01T16:46:33.153182",
   "languages": {
     "Python": 410478,
     "JavaScript": 88553,
@@ -44,17 +44,43 @@
       "dataLicense": "CC0-1.0",
       "SPDXID": "SPDXRef-DOCUMENT",
       "name": "com.github.evolbioinfo/pastml",
-      "documentNamespace": "https://spdx.org/spdxdocs/protobom/1236780f-27c9-4d67-b189-7ade0d9df53d",
+      "documentNamespace": "https://spdx.org/spdxdocs/protobom/07f4e136-5b17-439d-8d1d-8c6e21e36742",
       "comment": "Exact versions could not be resolved for some packages. For more information: https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph#dependencies-included.",
       "creationInfo": {
         "creators": [
-          "Tool: protobom-v0.0.0-20261201200529-8bcc33265f19+dirty",
+          "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
           "Tool: GitHub.com-Dependency-Graph",
           "Tool: dependabot"
         ],
-        "created": "2026-12-02T05:46:55Z"
+        "created": "2027-01-01T16:46:41Z"
       },
       "packages": [
+        {
+          "name": "six",
+          "SPDXID": "SPDXRef-pypi-six-217207",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/six"
+            }
+          ]
+        },
+        {
+          "name": "biopython",
+          "SPDXID": "SPDXRef-pypi-biopython-19d191",
+          "downloadLocation": "NOASSERTION",
+          "filesAnalyzed": false,
+          "externalRefs": [
+            {
+              "referenceCategory": "PACKAGE-MANAGER",
+              "referenceType": "purl",
+              "referenceLocator": "pkg:pypi/biopython"
+            }
+          ]
+        },
         {
           "name": "ete3",
           "SPDXID": "SPDXRef-pypi-ete3-ce8612",
@@ -137,28 +163,16 @@
           ]
         },
         {
-          "name": "six",
-          "SPDXID": "SPDXRef-pypi-six-217207",
+          "name": "actions/setup-python",
+          "SPDXID": "SPDXRef-githubactions-actions-setup-python-5..-ef8212",
+          "versionInfo": "5.*.*",
           "downloadLocation": "NOASSERTION",
           "filesAnalyzed": false,
           "externalRefs": [
             {
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/six"
-            }
-          ]
-        },
-        {
-          "name": "biopython",
-          "SPDXID": "SPDXRef-pypi-biopython-19d191",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:pypi/biopython"
+              "referenceLocator": "pkg:githubactions/actions/setup-python@5.%2A.%2A"
             }
           ]
         },
@@ -173,20 +187,6 @@
               "referenceCategory": "PACKAGE-MANAGER",
               "referenceType": "purl",
               "referenceLocator": "pkg:githubactions/actions/checkout@4.%2A.%2A"
-            }
-          ]
-        },
-        {
-          "name": "actions/setup-python",
-          "SPDXID": "SPDXRef-githubactions-actions-setup-python-5..-ef8212",
-          "versionInfo": "5.*.*",
-          "downloadLocation": "NOASSERTION",
-          "filesAnalyzed": false,
-          "externalRefs": [
-            {
-              "referenceCategory": "PACKAGE-MANAGER",
-              "referenceType": "purl",
-              "referenceLocator": "pkg:githubactions/actions/setup-python@5.%2A.%2A"
             }
           ]
         },
@@ -207,6 +207,16 @@
         }
       ],
       "relationships": [
+        {
+          "spdxElementId": "SPDXRef-github-evolbioinfo-pastml-master-66ea00",
+          "relatedSpdxElement": "SPDXRef-pypi-six-217207",
+          "relationshipType": "DEPENDS_ON"
+        },
+        {
+          "spdxElementId": "SPDXRef-github-evolbioinfo-pastml-master-66ea00",
+          "relatedSpdxElement": "SPDXRef-pypi-biopython-19d191",
+          "relationshipType": "DEPENDS_ON"
+        },
         {
           "spdxElementId": "SPDXRef-github-evolbioinfo-pastml-master-66ea00",
           "relatedSpdxElement": "SPDXRef-pypi-ete3-ce8612",
@@ -235,16 +245,6 @@
         {
           "spdxElementId": "SPDXRef-github-evolbioinfo-pastml-master-66ea00",
           "relatedSpdxElement": "SPDXRef-pypi-scipy-1.14.1-2940f5",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-evolbioinfo-pastml-master-66ea00",
-          "relatedSpdxElement": "SPDXRef-pypi-six-217207",
-          "relationshipType": "DEPENDS_ON"
-        },
-        {
-          "spdxElementId": "SPDXRef-github-evolbioinfo-pastml-master-66ea00",
-          "relatedSpdxElement": "SPDXRef-pypi-biopython-19d191",
           "relationshipType": "DEPENDS_ON"
         },
         {
